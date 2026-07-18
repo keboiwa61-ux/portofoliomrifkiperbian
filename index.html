@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rifki — Web Developer & Guru TIK</title>
+<meta name="description" content="Portofolio Rifki, pengembang web full-stack dan pendidik TIK yang membangun sistem administrasi sekolah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">RIFKI<span class="dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#tentang">Tentang</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">// WEB DEVELOPER &amp; GURU TIK</p>
+        <h1 class="headline">Membangun sistem<br>yang benar-benar<br><span class="accent-text">dipakai sekolah.</span></h1>
+        <p class="hero-sub">Saya merancang dan mengembangkan aplikasi web administrasi sekolah — dari absensi digital berbasis QR hingga sistem PPDB — dengan PHP, MySQL, dan JavaScript. Dipakai langsung oleh guru, siswa, dan staf tata usaha di dunia nyata.</p>
+        <div class="hero-cta">
+          <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+          <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="status-panel" aria-label="Ringkasan sistem">
+        <div class="status-head">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>SYSTEM STATUS — OPERATIONAL</span>
+        </div>
+        <div class="status-grid">
+          <div class="status-item">
+            <span class="status-value">4</span>
+            <span class="status-label">Proyek Aktif</span>
+          </div>
+          <div class="status-item">
+            <span class="status-value">3</span>
+            <span class="status-label">Role Pengguna / Sistem</span>
+          </div>
+          <div class="status-item">
+            <span class="status-value">100%</span>
+            <span class="status-label">Deploy Rate</span>
+          </div>
+          <div class="status-item">
+            <span class="status-value">PHP·JS</span>
+            <span class="status-label">Stack Utama</span>
+          </div>
+        </div>
+        <div class="status-log">
+          <p><span class="log-time">[LOG]</span> qr-attendance-system → deployed</p>
+          <p><span class="log-time">[LOG]</span> ppdb-system → deployed</p>
+          <p><span class="log-time">[LOG]</span> academic-dashboard → deployed</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENTANG -->
+  <section class="section" id="tentang">
+    <div class="section-inner about-grid">
+      <div class="about-photo">
+        <div class="photo-frame">
+          <!-- Ganti div di bawah dengan <img src="foto-saya.jpg" alt="Foto Rifki"> setelah foto diunggah -->
+          <div class="photo-placeholder">R</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">// TENTANG</p>
+        <h2 class="section-title">Dari ruang kelas ke ruang kode.</h2>
+        <p>Saya bekerja di lingkungan pendidikan sebagai pengajar TIK, dan dari sanalah saya melihat langsung masalah administratif yang dihadapi sekolah sehari-hari — pencatatan absensi manual, alur pendaftaran siswa baru yang berbelit, hingga pengelolaan nilai yang tersebar di banyak berkas.</p>
+        <p>Berangkat dari situ, saya membangun aplikasi web untuk menyelesaikannya secara langsung: sistem absensi berbasis QR code, platform PPDB multi-langkah, dan dashboard akademik dengan banyak peran pengguna. Semuanya dirancang agar mudah dipakai oleh admin, guru, maupun siswa, dan siap dijalankan di lingkungan sekolah seperti XAMPP maupun Laragon.</p>
+        <p>Di luar proyek sekolah, saya juga senang bereksperimen dengan pengembangan web kreatif — termasuk membangun game berbasis browser sebagai media belajar logika pemrograman yang lebih menyenangkan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEAHLIAN -->
+  <section class="section section-alt" id="keahlian">
+    <div class="section-inner">
+      <p class="eyebrow">// KEAHLIAN</p>
+      <h2 class="section-title">Stack yang saya pakai untuk membangun sistem.</h2>
+
+      <div class="stack-grid">
+        <div class="stack-card">
+          <span class="stack-index">01 · BACKEND</span>
+          <ul class="stack-list">
+            <li>PHP (native &amp; prosedural/OOP)</li>
+            <li>MySQL — desain skema &amp; query</li>
+            <li>REST-style endpoint untuk AJAX</li>
+            <li>Autentikasi &amp; role-based access</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <span class="stack-index">02 · FRONTEND</span>
+          <ul class="stack-list">
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript (vanilla &amp; AJAX)</li>
+            <li>React.js untuk dashboard interaktif</li>
+            <li>Bootstrap / Tailwind CSS</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <span class="stack-index">03 · TOOLS &amp; ENVIRONMENT</span>
+          <ul class="stack-list">
+            <li>XAMPP / Laragon</li>
+            <li>Git &amp; GitHub</li>
+            <li>Ekspor data ke Excel (PhpSpreadsheet)</li>
+            <li>QR Code generation &amp; scanning</li>
+          </ul>
+        </div>
+        <div class="stack-card">
+          <span class="stack-index">04 · LAINNYA</span>
+          <ul class="stack-list">
+            <li>Dokumentasi teknis &amp; laporan formal</li>
+            <li>Perancangan ERD &amp; DFD</li>
+            <li>UI dashboard multi-role</li>
+            <li>Dasar IoT (MQTT, arsitektur edge/cloud)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYEK -->
+  <section class="section" id="proyek">
+    <div class="section-inner">
+      <p class="eyebrow">// PROYEK</p>
+      <h2 class="section-title">Sistem yang sudah dibangun &amp; digunakan.</h2>
+
+      <div class="project-list">
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-status">● LIVE</span>
+            <span class="project-tag">PHP · MySQL</span>
+          </div>
+          <h3>Sistem Absensi Digital Berbasis QR Code</h3>
+          <p>Aplikasi absensi sekolah dengan pemindaian QR code, mendukung tiga peran pengguna (Admin, Guru, Siswa), manajemen sesi absensi, dan ekspor data ke Excel. Dibangun untuk berjalan di lingkungan XAMPP/Laragon.</p>
+          <div class="project-tech">
+            <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>AJAX</span><span>QR Code</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-status">● LIVE</span>
+            <span class="project-tag">PHP · MySQL</span>
+          </div>
+          <h3>Sistem PPDB (Penerimaan Peserta Didik Baru)</h3>
+          <p>Platform pendaftaran siswa baru dengan formulir multi-langkah, unggah dokumen, serta dashboard terpisah untuk panitia dan admin. Dilengkapi laporan resmi tujuh bab untuk keperluan dokumentasi sekolah.</p>
+          <div class="project-tech">
+            <span>PHP</span><span>MySQL</span><span>Bootstrap</span><span>Role-based Access</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-status">● LIVE</span>
+            <span class="project-tag">PHP · MySQL</span>
+          </div>
+          <h3>Sistem Manajemen Akademik</h3>
+          <p>Sistem pengelolaan nilai dan absensi siswa dengan tiga dashboard peran (Admin, Guru, Siswa), dirancang untuk menggantikan pencatatan manual dengan alur kerja digital yang lebih rapi dan terpusat.</p>
+          <div class="project-tech">
+            <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Dashboard Multi-Role</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-status">● LIVE</span>
+            <span class="project-tag">HTML · JS</span>
+          </div>
+          <h3>Neon Racer — Browser Racing Game</h3>
+          <p>Game balap bergaya cyberpunk yang berjalan sepenuhnya di browser dalam satu file HTML. Proyek eksplorasi creative coding untuk mengasah logika game loop, physics sederhana, dan rendering canvas.</p>
+          <div class="project-tech">
+            <span>HTML5 Canvas</span><span>JavaScript</span><span>Game Dev</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section class="section section-alt" id="kontak">
+    <div class="section-inner contact-inner">
+      <p class="eyebrow">// KONTAK</p>
+      <h2 class="section-title">Punya proyek atau sistem yang ingin dibangun?</h2>
+      <p class="contact-sub">Terbuka untuk kolaborasi pengembangan web sekolah, sistem administrasi, maupun proyek digital lainnya.</p>
+
+      <div class="contact-links">
+        <a href="mailto:email-anda@contoh.com" class="contact-link">
+          <span class="contact-label">EMAIL</span>
+          <span class="contact-value">email-anda@contoh.com</span>
+        </a>
+        <a href="https://github.com/username-anda" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">GITHUB</span>
+          <span class="contact-value">github.com/username-anda</span>
+        </a>
+        <a href="https://wa.me/62xxxxxxxxxxx" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">WHATSAPP</span>
+          <span class="contact-value">+62 xxx-xxxx-xxxx</span>
+        </a>
+        <a href="https://linkedin.com/in/username-anda" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">LINKEDIN</span>
+          <span class="contact-value">linkedin.com/in/username-anda</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <span>© <span id="year"></span> Rifki. Dibangun dengan HTML, CSS &amp; JavaScript.</span>
+    <a href="#top">Kembali ke atas ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
